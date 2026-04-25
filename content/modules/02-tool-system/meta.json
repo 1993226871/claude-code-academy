@@ -1,0 +1,14 @@
+{
+  "slug": "02-tool-system",
+  "title": "The Tool System",
+  "description": "Deep dive into the 40+ built-in tools and the factory pattern that creates them",
+  "order": 2,
+  "level": "Intermediate",
+  "prerequisites": ["01-architecture-overview"],
+  "lessons": [
+    { "slug": "01-tool-interface", "title": "The Tool Interface" },
+    { "slug": "02-buildtool-factory", "title": "The buildTool Factory" },
+    { "slug": "03-tool-categories", "title": "Tool Categories" },
+    { "slug": "04-tool-execution", "title": "Tool Execution Flow" }
+  ]
+}

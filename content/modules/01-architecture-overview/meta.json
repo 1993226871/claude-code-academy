@@ -1,0 +1,13 @@
+{
+  "slug": "01-architecture-overview",
+  "title": "Architecture Overview",
+  "description": "Understand the layered architecture and design patterns that power Claude Code",
+  "order": 1,
+  "level": "Basics",
+  "prerequisites": [],
+  "lessons": [
+    { "slug": "01-introduction", "title": "Introduction to Layered Architecture" },
+    { "slug": "02-entry-points", "title": "Application Entry Points" },
+    { "slug": "03-design-patterns", "title": "Key Design Patterns" }
+  ]
+}
